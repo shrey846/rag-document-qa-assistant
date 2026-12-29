@@ -1,0 +1,1 @@
+FastAPI is a modern Python web framework for building REST APIs with automatic Pydantic validation and OpenAPI documentation. PostgreSQL is a relational database supporting ACID transactions, structured SQL schemas, indexing, and aggregation queries for reliable backend persistence.
